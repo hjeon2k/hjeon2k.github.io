@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hyesung Jeon</title>
+  <script>
+    // Old address: /hyesungjeon.github.io/<path> -> /<path>
+    var prefix = "/hyesungjeon.github.io";
+    var p = location.pathname;
+    if (p === prefix || p.indexOf(prefix + "/") === 0) {
+      location.replace((p.slice(prefix.length) || "/") + location.search + location.hash);
+    }
+  </script>
+</head>
+<body>
+  <p>Page not found. Go to <a href="https://hjeon2k.github.io/">https://hjeon2k.github.io/</a>.</p>
+</body>
+</html>
